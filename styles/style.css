@@ -1,0 +1,15 @@
+#header {
+    background-image: url(../imgs/pattern.png);
+    background-color: hsl(206, 100%, 43%);
+    height: 130px;
+}
+
+#headerlogo {
+    width: 140px;
+    height: 200px;
+
+}
+
+.evidenziato {
+    background-color: yellow;
+}
