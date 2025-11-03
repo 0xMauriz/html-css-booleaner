@@ -2,6 +2,7 @@
     background-image: url(../imgs/pattern.png);
     background-color: hsl(206, 100%, 43%);
     height: 120px;
+    margin: 1px;
     padding: 1px;
 }
 
@@ -12,6 +13,10 @@
 
 }
 
+#tabella {
+    border-spacing: 0px;
+}
+
 .secondario {
     color: gray;
 }
@@ -20,16 +25,11 @@
     background-color: yellow;
 }
 
-.footertxt {
-    color: gray;
-}
-
-.footerimgs {
-    width: 200px;
-}
-
 .righetabella {
     background-color: rgb(0, 174, 239);
+    color: white;
+    padding-right: 130px;
+    text-align: left;
 }
 
 .righetabella1 {
@@ -38,4 +38,21 @@
 
 .righetabella2 {
     background-color: rgb(255, 255, 255);
+}
+
+.footertxt {
+    color: rgb(255, 255, 255);
+    font-size: large;
+    margin-top: -130px;
+    margin-left: 10px;
+}
+
+.footerimg {
+    width: 200px;
+    margin-top: 10px;
+}
+
+.footerimg1 {
+    width: 200px;
+    margin-top: 100px;
 }
