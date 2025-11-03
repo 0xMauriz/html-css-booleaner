@@ -1,15 +1,41 @@
 #header {
     background-image: url(../imgs/pattern.png);
     background-color: hsl(206, 100%, 43%);
-    height: 130px;
+    height: 120px;
+    padding: 1px;
 }
 
 #headerlogo {
-    width: 140px;
-    height: 200px;
+    width: 150px;
+    height: 160px;
+    margin-left: 10px;
 
+}
+
+.secondario {
+    color: gray;
 }
 
 .evidenziato {
     background-color: yellow;
+}
+
+.footertxt {
+    color: gray;
+}
+
+.footerimgs {
+    width: 200px;
+}
+
+.righetabella {
+    background-color: rgb(0, 174, 239);
+}
+
+.righetabella1 {
+    background-color: rgb(173, 224, 238);
+}
+
+.righetabella2 {
+    background-color: rgb(255, 255, 255);
 }
